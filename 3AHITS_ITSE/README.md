@@ -6,7 +6,7 @@
 
 | Datum | Thema | Link |
 |---|---|---|
-| 03.11.2026 | Netzwerk (NAT / Bridged, Dateitransfer) | [2026-11-03](2026-11-03.html) |
+| 03.11.2026 | Networking zwischen Kali und Metasploitable | [2026-11-03](2026-11-03.html) |
 | 21.11.2026 | Hashing und Encoding | [2026-11-21](2026-11-21.html) |
 | 03.12.2026 | Bilder verorten (IMINT) | [2026-12-03](2026-12-03.html) |
 
